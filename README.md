@@ -36,6 +36,7 @@ predict_future_sales_api/
 Requiere Python 3.11. Con conda:
 
 ```bash
+git clone https://github.com/denissediaz-lang/Predict-future-sales-api.git predict_future_sales_api
 conda create -n future_sales_api python=3.11 -y
 conda activate future_sales_api
 cd predict_future_sales_api
