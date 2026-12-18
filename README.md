@@ -2,7 +2,12 @@
 
 API de predicción de las ventas mensuales (`item_cnt_month`) de un producto en una tienda. Expone el pipeline completo del Proyecto #2 (preprocesamiento y modelo XGBoost) del repositorio de investigación [Predict-future-sales](https://github.com/denissediaz-lang/Predict-future-sales).
 
-Proyecto #3 del curso Product Development, Maestría en Business Intelligence y Analytics, Universidad Galileo. Equipo: Denisse Diaz, Cindy Raxjal y Bernard Zúñiga.
+Proyecto #3 del curso Product Development, Maestría en Business Intelligence y Analytics, Universidad Galileo. 
+
+Equipo: 
+Denisse Gabriela Díaz Constanza - 25000924
+Cyndi Marjorie Nohemy Raxjal Pirir - 14003771
+Bernard Alexander Zúñiga Dávila - 25005389
 
 ## Estructura
 
